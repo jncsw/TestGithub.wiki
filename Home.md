@@ -1,4 +1,4 @@
 Welcome to the TestGithub wiki!
 # Wiki
-* Issues
+* "Issues":https://github.com/jncsw/TestGithub/wiki/New-Issue
 * Hello
