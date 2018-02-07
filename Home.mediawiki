@@ -3,6 +3,6 @@ Welcome to the TestGithub wiki!
 "Issues:https://github.com/jncsw/TestGithub/wiki/New-Issue
 
 
-"GitHub":https://github.com/
+"GitHub":"https://github.com/"
 
 * Hello
